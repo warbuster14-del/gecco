@@ -1,0 +1,19 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+
+# Mac
+.DS_Store
+
+# Editor directories and files
+.vscode/
+.idea/
+
+# Build
+dist/
+build/
+
+# Static site mirroring
+mirror/
+
